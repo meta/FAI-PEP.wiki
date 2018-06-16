@@ -1,1 +1,1 @@
-Welcome to the caffe2-benchmarking wiki!
+Welcome to the Facebook AI Performance Evaluation Platform wiki!
