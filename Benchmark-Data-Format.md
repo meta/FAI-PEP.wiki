@@ -1,0 +1,3 @@
+The AI performance evaluation platform is a framework and backend agnostic platform. Different frameworks/backends can be plugged in to the platform with minimal change. The harness drives the frameworks running on device to collect the desired metrics. However, different frameworks may be invoked differently. They may also generate the metrics in different formats. Thus, the harness needs to customize the driver for and framework and convert the generated metrics to a unified format. 
+
+In the harness codebase, `benchmarking/frameworks` directory contains 
