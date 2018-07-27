@@ -1,5 +1,5 @@
 # How to use
-* Meta data file explained
+* [Meta data file explained](https://github.com/facebook/FAI-PEP/wiki/Meta-data-file-explained)
 
 # Contribute
 * [Add a new model](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-model)
