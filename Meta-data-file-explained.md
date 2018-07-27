@@ -37,4 +37,7 @@ The json file is composed of two main fields: `model` and `tests`
 
 `model` is a dictionary containing all information related to the model. The required fields are different for different frameworks. Some commonly used fields are:
 
-* `files`: a dictionary containing the description of the model files or other files used in the benchmark binary. 
+* `files`: a dictionary containing the description of the model files or other files used in the benchmark binary.  The key is a unique name that may be referred in the test's `arguments` field. The value is another dictionary containing the following fields:
+    * `filename`: the name of the file.
+    * `location`: a full path indicating where the file is saved. It can be a local directory or a web URL.
+    * `md5`: the md5 hash for the file. It is used for caching purpose. You may not need to calculate the md5 hash  manually. The harness may calculate it and update the file. If the file is changed, the md5 is re-calculated. You can provide a PR to make it available for all users. 
