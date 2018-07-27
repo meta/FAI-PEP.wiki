@@ -1,3 +1,6 @@
+# How to use
+* Meta data file explained
+
 # Contribute
 * [Add a new model](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-model)
 * [Add a new variant of an existing binary](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-variant-of-an-existing-binary)
