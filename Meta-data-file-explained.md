@@ -37,7 +37,16 @@ The json file is composed of two main fields: `model` and `tests`
 
 `model` is a dictionary containing all information related to the model. The required fields are different for different frameworks. Some commonly used fields are:
 
+* `name`: the name of the model.
 * `files`: a dictionary containing the description of the model files or other files used in the benchmark binary.  The key is a unique name that may be referred in the test's `arguments` field. The value is another dictionary containing the following fields:
     * `filename`: the name of the file.
     * `location`: a full path indicating where the file is saved. It can be a local directory or a web URL.
     * `md5`: the md5 hash for the file. It is used for caching purpose. You may not need to calculate the md5 hash  manually. The harness may calculate it and update the file. If the file is changed, the md5 is re-calculated. You can provide a PR to make it available for all users. 
+    * `target` (optional): if the test is only meant for one platform, this field specifies the target directory the file is copied to in that platform.
+
+`tests` is a list containing one or multiple benchmark tests on the specified model. Each test may contain multiple fields. An example of the fields are:
+
+* `metric`: a field indicating the metric to collect in the benchmark. Please note this `metric` field is only used to parse the data outputted from the benchmark binary. The binary may output the actual collected metric.
+* `arguments`: a string for command line arguments. You can put arbitrary arguments in the string. If some contents referred in some fields of the `test` or the `model` fields, they can be referenced in the string using `{<dot separated hierarchical field names>}`. It is useful when referring to some files that need to be copied to the target platform and the absolute path change. It is also useful for referring to fields such as `iter`, `warmup`, which may be used by the benchmark harness. You can refer to `specifications/models/caffe2/squeezenet/squeezenet.json` as an example.
+* `iter`: the number of iterations to run the benchmark binary. Its value is used by the harness. If this value needs to be passed to the benchmark binary, you can put it as a variable to the `arguments` field.
+* `warmup`: the number of warmup iterations the benchmark binary runs without collecting the metrics.
