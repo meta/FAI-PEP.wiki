@@ -54,3 +54,7 @@ The meaning of each field is as follows:
 The binary may run multiple times and collect the same data each time. The number of iterations is specified in the field `iter` in the json file. The harness relies on the number of times the combined field `type` of value `NET` and the field `value` to determine whether the pre-determined number of iterations are satisfied. Thus it is important to use `NET` for the model level metric.
 
 ### json_with_identifier_converter
+
+`json_with_identifier_converter` takes input data with multiple lines. Each line may or may not be a line with the metric. The lines with metric contain identifier specified by the framework. The content after the identifier is expected to be a valid json string. The content before the identifier can be anything. This converter is useful if the output is adb logcat from Android. The output of the benchmark metrics may be intermixed with logs from other processes on the Android system.
+
+Except the above difference, the parser is the same as `json_converter`.
