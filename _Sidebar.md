@@ -1,5 +1,6 @@
 # How to use
 * [Meta data file explained](https://github.com/facebook/FAI-PEP/wiki/Meta-data-file-explained)
+* [Work with iOS](https://github.com/facebook/FAI-PEP/wiki/Work-with-iOS)
 
 # Contribute
 * [Add a new model](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-model)
