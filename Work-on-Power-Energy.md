@@ -11,6 +11,6 @@ We support using [monsoon power monitor](https://www.msoon.com/online-store) to 
 
 ## Run
 * Turn on monsoon power monitor
-* Power up the main channel (run a script)
+* Power up the main channel (run a sample script from monsoon doc)
 * Turn on the phone
 * Run benchmark, e.g. [SqueezeNet model](https://github.com/facebook/FAI-PEP/blob/master/specifications/models/caffe2/squeezenet/squeezenet_power.json)
