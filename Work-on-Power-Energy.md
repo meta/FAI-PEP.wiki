@@ -8,3 +8,9 @@ We support using [monsoon power monitor](https://www.msoon.com/online-store) to 
 ## Software setup (with Mac)
 * Install libusb
 * Install python driver for the monsoon power monitor: `pip install monsoon`
+
+## Run
+* Turn on monsoon power monitor
+* Power up the main channel (run a script)
+* Turn on the phone
+* Run benchmark, e.g. [SqueezeNet model](https://github.com/facebook/FAI-PEP/blob/master/specifications/models/caffe2/squeezenet/squeezenet_power.json)
