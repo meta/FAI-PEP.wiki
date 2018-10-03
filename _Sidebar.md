@@ -9,3 +9,6 @@
 * [Add a new binary](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-binary)
 * [Add a new framework](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-framework)
 * [Supported input metric data formats](https://github.com/facebook/FAI-PEP/wiki/Supported-input-metric-data-formats)
+
+# Objectives
+* [Design principles](https://github.com/facebook/FAI-PEP/wiki/Design-Principles)
