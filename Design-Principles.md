@@ -13,10 +13,10 @@ For example, in the command line the test json file is explicitly specified. In 
 
 There is no defaults that may affect the benchmark result.
 
-### Composibility
+### Composability
 The code performing different functionalities are clearly separated. 
 
-Composibility is considered more important than being efficient. 
+Composability is considered more important than being efficient. 
 
 ### Extensibility
 Without invasive changes, the framework can be extended to support:
