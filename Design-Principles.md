@@ -23,3 +23,9 @@ Without invasive changes, the framework can be extended to support:
 * new metrics
 * new pre-/post-processing routines
 * new blocks in the flow
+
+### Centralization
+It is very easy to follow from the command line to understand what happens in the benchmarking process
+
+* From the `--platform`, one can find the target device as well as the exact build process
+* From the `--benchmark_file`, one can find the entire benchmarking process: the model, the pre/post processes, the runtime conditions etc.
