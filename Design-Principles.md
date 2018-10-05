@@ -1,5 +1,5 @@
 The benchmarking platform is designed under the following principles:
-### Generalisability
+### Generalizability
 The benchmarking platform is designed to support any ML framework and any backend without invasive changes to the core of the platform. All changes can be restricted to files under the framework or platform directory following a flexible python API. 
 
 The framework and backend developers can contribute to the benchmarking platform in the ways deemed most fit to them. This is a much more flexible way than providing a rigid external API that the frameworks and backends need to bind.
