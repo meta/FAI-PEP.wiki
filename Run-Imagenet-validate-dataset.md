@@ -1,0 +1,3 @@
+The imagenet validation dataset contains 50K images for 1K categories, with 50 images per category. The total size is about 7GB, which definitely cannot fit in the flash memory of most of the phones/embedded devices. However, we do want to benchmark the performance as well as accuracy on phones for the entire validation dataset. FAI-PEP provides an easy way for people to achieve that goal.
+
+FAI-PEP uses a batch mechanism reduce the required size to 
