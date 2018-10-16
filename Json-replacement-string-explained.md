@@ -2,10 +2,10 @@ When you write a new benchmark specification in a json file, you may want to spe
 
 ## Reference a redefined field
 Some patten strings are predefined and can be referenced in any field of the json file. Here is a list of them:
-* {HOSTDIR}: a temporary directory generated on the host platform.
-* {TGTDIR}: a directory on the target platform.
-* {FAIPEPROOT}: the root directory of the github clone of FAI-PEP.
-* {INDEX}: if the json file has a field `repeat` within `model`, the test is repeated `repeat` times. {INDEX} is the index for the current iteration within `repeat`.
+* `{HOSTDIR}`: a temporary directory generated on the host platform.
+* `{TGTDIR}`: a directory on the target platform.
+* `{FAIPEPROOT}`: the root directory of the github clone of FAI-PEP.
+* `{INDEX}`: if the json file has a field `repeat` within `model`, the test is repeated `repeat` times. `{INDEX} `is the index for the current iteration within `repeat`.
 
 ## Reference a field parsed from the command line
 If you want to pass some values to the benchmark, you can specify a json string using flag `--string_map`. An example of the command line is:
