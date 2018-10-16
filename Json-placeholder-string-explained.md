@@ -5,7 +5,7 @@ Some patten strings are predefined and can be referenced in any field of the jso
 * `{HOSTDIR}`: a temporary directory generated on the host platform.
 * `{TGTDIR}`: a directory on the target platform.
 * `{FAIPEPROOT}`: the root directory of the github clone of FAI-PEP.
-* `{INDEX}`: if the json file has a field `repeat` within `model`, the test is repeated `repeat` times. `{INDEX} `is the index for the current iteration within `repeat`.
+* `{INDEX}`: if the json file has a field `repeat` within `model`, the test is repeated `repeat` times. `{INDEX} `is the index for the current iteration within `repeat`, in the range of 0 to `repeat-1`.
 
 ## Reference a field parsed from the command line
 If you want to pass some values to the benchmark, you can specify a json string using flag `--string_map`. An example of the command line is:
