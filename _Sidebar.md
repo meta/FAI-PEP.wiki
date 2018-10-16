@@ -10,6 +10,6 @@
 * [Add a new binary](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-binary)
 * [Add a new framework](https://github.com/facebook/FAI-PEP/wiki/Add-a-new-framework)
 * [Supported input metric data formats](https://github.com/facebook/FAI-PEP/wiki/Supported-input-metric-data-formats)
-* [Json replacement string explained](https://github.com/facebook/FAI-PEP/wiki/Json-replacement-string-explained)
+* [Json placeholder string explained](https://github.com/facebook/FAI-PEP/wiki/Json-placeholder-string-explained)
 # Objectives
 * [Design principles](https://github.com/facebook/FAI-PEP/wiki/Design-Principles)
