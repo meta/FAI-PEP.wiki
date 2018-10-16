@@ -16,7 +16,11 @@ The `{imagenet_dir}` in json file `specifications/models/caffe2/squeezenet/squee
 
 ## Reference a file generated during build
 
+In the build, one main benchmark runtime is generated. That binary can be referenced as `{program}` in the commands.
 
+In addition, it is also possible to build multiple binaries in the build step. Besides the main runtime, other binaries can be placed in the same directory as the main binary (needs to be manually done in the build step). an example can be found [here](https://github.com/facebook/FAI-PEP/blob/master/specifications/frameworks/caffe2/android/with_host/build.sh).
+
+Those binaries can be referenced as the name of the binary with curly braces surrounded (`{<binary_name>}`).
 
 ## Reference a field in the json file
 
