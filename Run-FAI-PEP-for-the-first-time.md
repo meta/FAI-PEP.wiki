@@ -30,6 +30,6 @@ After this, a `config.txt` file is generated:
   "--timeout": 300
 }
 ```
-If you plan to change the defaults, you can edit the file directly.
+If you plan to change the defaults, you can edit the file directly. Probably you may want to change the framework or platforms if you don't work on caffe2 and android.
 
 **Please be sure the framework repo can build the framework runtime before running FAI-PEP. If the build fails, FAI-PEP reports a build error. On some framework, e.g. Caffe2, if some libraries are not installed but the framework build desires, the framework may silently ignores the library.**
