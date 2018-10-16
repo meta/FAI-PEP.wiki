@@ -4,6 +4,7 @@
 * [Work with iOS](https://github.com/facebook/FAI-PEP/wiki/Work-with-iOS)
 * [Work on Power/Energy](https://github.com/facebook/FAI-PEP/wiki/Work-on-Power-Energy)
 * [Run Imagenet validate dataset](https://github.com/facebook/FAI-PEP/wiki/Run-Imagenet-validate-dataset)
+* [Convert ONNX models to Caffe2 models](https://github.com/facebook/FAI-PEP/wiki/Convert-ONNX-models-to-Caffe2-models)
 * [Presentations](https://github.com/facebook/FAI-PEP/wiki/Presentations)
 
 # Contribute
