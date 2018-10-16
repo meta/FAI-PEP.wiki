@@ -8,8 +8,15 @@ Some patten strings are predefined and can be referenced in any field of the jso
 * {INDEX}: if the json file has a field `repeat` within `model`, the test is repeated `repeat` times. {INDEX} is the index for the current iteration within `repeat`.
 
 ## Reference a field parsed from the command line
+If you want to pass some values to the benchmark, you can specify a json string using flag `--string_map`. An example of the command line is:
+```
+./benchmarking/run_bench.py -b specifications/models/caffe2/squeezenet/squeezenet_accuracy_imagenet.json --string_map '{"imagenet_dir": "~/caffe2/imagenet"}'
+```
+The `{imagenet_dir}` in json file `specifications/models/caffe2/squeezenet/squeezenet_accuracy_imagenet.json` is replaced with `~/caffe2/imagenet`.
 
 ## Reference a file generated during build
+
+
 
 ## Reference a field in the json file
 
