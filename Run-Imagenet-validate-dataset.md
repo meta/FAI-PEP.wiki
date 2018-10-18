@@ -2,7 +2,12 @@ The imagenet validation dataset contains 50K images for 1K categories, with 50 i
 
 FAI-PEP uses a batch mechanism to reduce the required dataset size. Obviously the benchmark runtime cannot process 50K images in one iteration. Thus, we can randomly divide the images to many mini-batches (e.g. 500 mini-batches), and the benchmark runtime only requires the data for that mini-batch, which consumes significantly less space. 
 
-An example of the the json specification is [here](https://github.com/facebook/FAI-PEP/blob/master/specifications/models/caffe2/squeezenet/squeezenet_accuracy_imagenet.json). Please note the OpenCV needs to be installed on the host server. Below some key steps are explained.
+An example of the the json specification is [here](https://github.com/facebook/FAI-PEP/blob/master/specifications/models/caffe2/squeezenet/squeezenet_accuracy_imagenet.json). An example of the command to run the benchmark is:
+```
+./benchmarking/run_bench.py -b specifications/models/caffe2/squeezenet/squeezenet_accuracy_imagenet.json --string_map '{"imagenet_dir": "<local imagenet directory>"}' --platforms android/with_host
+```
+
+Please note the OpenCV needs to be installed on the host server. Below some key steps are explained.
 
 ## Fields in model
 
