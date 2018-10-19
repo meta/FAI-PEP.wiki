@@ -1,5 +1,7 @@
 When you write a new benchmark specification in a json file, you may want to specify the same value in different fields. You may also want to specify create temporary placeholders between different commands. FAI-PEP provides a mechanism to replace a string surrounded with curly braces (`{}`) with a replacement string. It provides flexibility and modularity.
 
+Due to implementation restriction, the placeholder names cannot contain dot '.'.
+
 ## Reference a redefined field
 Some patten strings are predefined and can be referenced in any field of the json file. Here is a list of them:
 * `{HOSTDIR}`: a temporary directory generated on the host platform.
