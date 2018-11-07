@@ -1,4 +1,5 @@
 # How to use
+* [Experiment with docker](https://github.com/facebook/FAI-PEP/wiki/Experiment-with-docker)
 * [Run FAI-PEP for the first time](https://github.com/facebook/FAI-PEP/wiki/Run-FAI-PEP-for-the-first-time)
 * [Meta data file explained](https://github.com/facebook/FAI-PEP/wiki/Meta-data-file-explained)
 * [Work with iOS](https://github.com/facebook/FAI-PEP/wiki/Work-with-iOS)
